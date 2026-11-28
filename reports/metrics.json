@@ -1,0 +1,11 @@
+{
+  "data_source": "synthetic data (same schema as Kaggle)",
+  "logistic_regression": {
+    "accuracy": 0.786,
+    "macro_f1": 0.787
+  },
+  "random_forest": {
+    "accuracy": 0.779,
+    "macro_f1": 0.777
+  }
+}
